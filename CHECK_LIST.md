@@ -1,4 +1,4 @@
-## Certificate Status (Updated at 2026-12-07 04:31:59)
+## Certificate Status (Updated at 2026-12-08 08:31:22)
 | Domain | Expiry Date (EC) | Issuer (EC) | Expiry Date (RSA) | Issuer (RSA) |
 |--------|------------------|-------------|-------------------|--------------|
 | neoaigc.com | Feb  9 13:41:34 2027 GMT |  O=Let's Encrypt | Feb  9 13:41:40 2027 GMT |  O=Let's Encrypt |
